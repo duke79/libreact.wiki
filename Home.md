@@ -1,0 +1,1 @@
+* [Consumer pattern](https://www.robinwieruch.de/react-context-api/)
